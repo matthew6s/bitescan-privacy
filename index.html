@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BiteScan — Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0D0D0D;
+            color: #E0E0E0;
+            line-height: 1.7;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+        }
+        h1 {
+            color: #4ADE80;
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+        .subtitle {
+            color: #888;
+            font-size: 14px;
+            margin-bottom: 40px;
+        }
+        h2 {
+            color: #FFFFFF;
+            font-size: 18px;
+            margin-top: 32px;
+            margin-bottom: 12px;
+        }
+        p {
+            margin-bottom: 16px;
+            color: #CCCCCC;
+            font-size: 15px;
+        }
+        .highlight {
+            background: rgba(74, 222, 128, 0.08);
+            border-left: 3px solid #4ADE80;
+            padding: 16px 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 20px 0;
+        }
+        .highlight p { margin-bottom: 0; }
+        ul {
+            margin: 12px 0 16px 24px;
+            color: #CCCCCC;
+            font-size: 15px;
+        }
+        li { margin-bottom: 8px; }
+        .badge-row {
+            display: flex;
+            gap: 12px;
+            margin: 24px 0;
+            flex-wrap: wrap;
+        }
+        .badge {
+            background: #1C1C1E;
+            border: 1px solid #333;
+            border-radius: 12px;
+            padding: 12px 20px;
+            text-align: center;
+            flex: 1;
+            min-width: 140px;
+        }
+        .badge-icon { font-size: 24px; margin-bottom: 4px; }
+        .badge-label { color: #4ADE80; font-size: 13px; font-weight: 600; }
+        footer {
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid #333;
+            color: #666;
+            font-size: 13px;
+        }
+        a { color: #4ADE80; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>BiteScan Privacy Policy</h1>
+        <p class="subtitle">Last updated: February 4, 2026</p>
+
+        <div class="highlight">
+            <p><strong>TL;DR:</strong> BiteScan stores everything locally on your device. We don't collect, transmit, or sell your personal data. Period.</p>
+        </div>
+
+        <div class="badge-row">
+            <div class="badge">
+                <div class="badge-icon">🛡️</div>
+                <div class="badge-label">No Account Required</div>
+            </div>
+            <div class="badge">
+                <div class="badge-icon">☁️</div>
+                <div class="badge-label">No Cloud Storage</div>
+            </div>
+            <div class="badge">
+                <div class="badge-icon">👁️</div>
+                <div class="badge-label">No Tracking</div>
+            </div>
+        </div>
+
+        <h2>1. Information We Collect</h2>
+        <p><strong>We do not collect any personal information.</strong> All data you enter into BiteScan — including food logs, nutritional goals, body stats, and custom foods — is stored exclusively in a local database on your device.</p>
+        <p>We do not require you to create an account, provide an email address, or share any identifying information to use the app.</p>
+
+        <h2>2. Data Storage</h2>
+        <p>All app data is stored locally on your device using an SQLite database and SharedPreferences. This includes:</p>
+        <ul>
+            <li>Meal entries and food logs</li>
+            <li>Custom food items you create</li>
+            <li>Daily calorie and macro goals</li>
+            <li>Onboarding body stats (age, height, weight, activity level)</li>
+            <li>App preferences and settings</li>
+        </ul>
+        <p>This data never leaves your device unless you explicitly choose to export it (e.g., CSV export via the share function).</p>
+
+        <h2>3. Third-Party Services</h2>
+        <p>BiteScan integrates with the following third-party services:</p>
+
+        <p><strong>OpenFoodFacts API</strong> — When you scan a barcode or search for foods, BiteScan sends the barcode number or search query to the OpenFoodFacts open database to retrieve nutritional information. No personal data is transmitted. OpenFoodFacts is an open-source, community-driven food database. <a href="https://world.openfoodfacts.org/terms-of-use" target="_blank">OpenFoodFacts Terms</a></p>
+
+        <p><strong>Google Gemini API (optional)</strong> — If you enable the Photo AI feature and provide your own API key, food photos you take are sent to Google's Gemini API for analysis. The photos are processed by Google's servers to identify foods and estimate nutrition. Google's <a href="https://ai.google.dev/terms" target="_blank">API Terms of Service</a> and <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a> apply to this usage. Your API key is stored locally on your device.</p>
+
+        <p><strong>Google Play / RevenueCat (Pro subscriptions)</strong> — If you purchase a Pro subscription, payment is processed through Google Play (or Apple App Store). We use RevenueCat to manage subscription status. RevenueCat receives an anonymous user identifier — no personal information is shared. <a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat Privacy Policy</a></p>
+
+        <h2>4. Data We Do NOT Collect</h2>
+        <ul>
+            <li>Names, email addresses, or phone numbers</li>
+            <li>Location data</li>
+            <li>Device identifiers or advertising IDs</li>
+            <li>Usage analytics or behavior tracking</li>
+            <li>Crash reports (unless you manually send them)</li>
+            <li>Health data to any external server</li>
+        </ul>
+
+        <h2>5. Data Deletion</h2>
+        <p>You have full control over your data at all times:</p>
+        <ul>
+            <li><strong>Clear Food Log</strong> — deletes all meal entries while keeping your goals and custom foods</li>
+            <li><strong>Reset Everything</strong> — deletes all data and returns the app to factory defaults</li>
+            <li><strong>Uninstall the app</strong> — removes all data from your device permanently</li>
+        </ul>
+        <p>Since we don't store your data on any server, there is nothing to request deletion of on our end.</p>
+
+        <h2>6. Children's Privacy</h2>
+        <p>BiteScan is not directed at children under 13. We do not knowingly collect any information from children. The app does not require account creation or collection of personal information from any user of any age.</p>
+
+        <h2>7. Changes to This Policy</h2>
+        <p>If we update this privacy policy, we will post the revised version here with an updated "Last updated" date. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+
+        <h2>8. Contact</h2>
+        <p>If you have questions about this privacy policy or BiteScan's data practices, contact us at:</p>
+        <p><a href="mailto:support@bitescan.app">support@bitescan.app</a></p>
+
+        <footer>
+            <p>© 2026 BiteScan. All rights reserved.</p>
+            <p>This privacy policy is effective as of February 4, 2026.</p>
+        </footer>
+    </div>
+</body>
+</html>
